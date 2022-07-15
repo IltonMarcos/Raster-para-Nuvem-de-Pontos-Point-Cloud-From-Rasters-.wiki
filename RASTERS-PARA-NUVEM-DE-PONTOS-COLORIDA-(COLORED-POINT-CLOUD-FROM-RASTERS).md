@@ -98,7 +98,16 @@ Salve a Nuvem de Pontos como .las ou .laz.( * Save the Point Cloud as .las or .l
 
 ### b) COLORIZAÇÃO DA NUVEM DE PONTOS.
 
-De Volta ao QGIS, com o Plugin LasTools instalado, digite na caixa de Ferramentas de Processamento "lascolor"( * Back in QGIS, with the LasTools Plugin installed, type in the Processing Tools box "lascolor")
+De Volta ao QGIS, com o Plugin LasTools instalado, digite na caixa de Ferramentas de Processamento "lascolor". Dê um clique duplo nesta ferramenta para abrí-la)"( * Back in QGIS, with the LasTools Plugin installed, type in the Processing Tools box "lascolor". Double-click this tool to open it):
+
+![RASTER PARA NUVEM DE PONTOS](https://github.com/IltonMarcos/Raster-para-Nuvem-de-Pontos-Point-Cloud-From-Rasters-/blob/main/acionando%20lascolor.png)
+
+
+Em “input LAS/LAZ file”, aponte para a nuvem de pontos que você gerou anteriormente( * In “input LAS/LAZ file”, point to the point cloud you generated earlier)
+
+Em “Input ortho”, aponte para o ortofotomosaico. ( * Under “Input ortho”, point to the orthophotomosaic.)
+
+Em “Output LAS/LAZ file [opcional]”, Escolha a pasta onde será salva a nuvem de pontos colorida. Digite o nome dela com a extensão pretendida(.las ou .laz). ( * In “Output LAS/LAZ file [optional]”, Choose the folder where the colored point cloud will be saved. Type her name with the desired extension (.las or .laz).)
 
 
 
