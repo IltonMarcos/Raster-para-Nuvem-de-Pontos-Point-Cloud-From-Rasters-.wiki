@@ -85,5 +85,7 @@ Aceite as transformações de Coordenadas clicando em “Apply to All”( * Acce
 
 
 
+Confira se a nuvem de pontos está correta(se tem as informações xyz - ferramenta “Point Picking” ) e se condiz com o MDS.
+
 
 
