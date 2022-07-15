@@ -109,8 +109,12 @@ Em “Input ortho”, aponte para o ortofotomosaico. ( * Under “Input ortho”
 
 Em “Output LAS/LAZ file [opcional]”, Escolha a pasta onde será salva a nuvem de pontos colorida. Digite o nome dela com a extensão pretendida(.las ou .laz). ( * In “Output LAS/LAZ file [optional]”, Choose the folder where the colored point cloud will be saved. Type her name with the desired extension (.las or .laz).)
 
+![RASTER PARA NUVEM DE PONTOS](https://github.com/IltonMarcos/Raster-para-Nuvem-de-Pontos-Point-Cloud-From-Rasters-/blob/main/colorizando%20nuvem%20de%20pontos%20com%20ortofoto.png)
 
 
+
+Terminando com sucesso esse processamento, você terá sua nuvem de pontos colorida. Então para comparação, arraste-a para dentro do Qgis, aguarde carregá-la e faça as comparações com o MDS e o ORTOFOTO que você já possui usando a ferramenta de identificação de feições e o plugin MAPSWIPE.
+Caso não saiba como fazer isso, inscreva-se gratuitamente no Curso de QGIS da Geoone(https://geoone.com.br/cursos/curso_gratis) e assista ao vídeo do professor Leandro sobre o plugin (https://youtu.be/IOPsXHt8YI8)
 
 
 
