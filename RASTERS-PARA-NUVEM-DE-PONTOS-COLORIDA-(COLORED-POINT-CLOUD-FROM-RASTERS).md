@@ -79,6 +79,9 @@ A maneira mais fácil é arrastá-lo para dentro do CloudCompare(* The easiest w
 
 Confira se as informações foram lidas corretamente e clique em “Apply All”.(* Check that the information was read correctly and click “Apply All”.)
 
+![RASTER PARA NUVEM DE PONTOS](https://github.com/IltonMarcos/Raster-para-Nuvem-de-Pontos-Point-Cloud-From-Rasters-/blob/main/conferir%20se%20os%20dados%20est%C3%A3o%20lidos%20corretamente.png)
+
+Aceite as transformações de Coordenadas clicando em “Apply to All”( * Accept the Coordinate transformations by clicking on “Apply to All”)
 
 
 
