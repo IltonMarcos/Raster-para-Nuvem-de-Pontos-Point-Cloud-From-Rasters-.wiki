@@ -85,7 +85,12 @@ Aceite as transformações de Coordenadas clicando em “Apply to All”( * Acce
 
 ![RASTER PARA NUVEM DE PONTOS](https://github.com/IltonMarcos/Raster-para-Nuvem-de-Pontos-Point-Cloud-From-Rasters-/blob/main/aceite%20as%20transforma%C3%A7%C3%B5es%20de%20coordenadas.png)
 
-Confira se a nuvem de pontos está correta(se tem as informações xyz - ferramenta “Point Picking” ) e se condiz com o MDS.
+Confira se a nuvem de pontos está correta(se tem as informações xyz - ferramenta “Point Picking” ) e se condiz com o MDS.( * Check if the point cloud is correct (if it has the xyz information - “Point Picking” tool) and if it matches the MDS.)
 
 ![RASTER PARA NUVEM DE PONTOS](https://github.com/IltonMarcos/Raster-para-Nuvem-de-Pontos-Point-Cloud-From-Rasters-/blob/main/point%20picking.png)
+
+Salve a Nuvem de Pontos como .las ou .laz.( * Save the Point Cloud as .las or .laz.)
+
+
+
 
