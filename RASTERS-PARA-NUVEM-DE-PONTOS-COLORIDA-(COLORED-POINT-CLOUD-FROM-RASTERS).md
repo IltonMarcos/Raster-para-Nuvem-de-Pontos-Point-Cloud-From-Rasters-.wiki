@@ -67,7 +67,7 @@ Em “XYZ File”, vamos nos 3 pontinhos, escolher em “Salvar Arquivo”, esco
 
 Enfim, clique em “Executar”(* Finally, click on “Run”)
 
-
+![QGIS GRASSS](https://github.com/IltonMarcos/Raster-para-Nuvem-de-Pontos-Point-Cloud-From-Rasters-/blob/main/rodar%20routxyz%20grass.png)
 
 
 
