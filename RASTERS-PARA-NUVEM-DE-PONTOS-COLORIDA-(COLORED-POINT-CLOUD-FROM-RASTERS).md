@@ -23,3 +23,4 @@ c) **Softwares:** QGIS com o Plugin LasTools (WhiteBoxTools pode ser uma alterna
 
 
 
+![ABRIR RASTER NO QGIS](https://github.com/IltonMarcos/Raster-para-Nuvem-de-Pontos-Point-Cloud-From-Rasters-/blob/main/abrir%20raster.png)
