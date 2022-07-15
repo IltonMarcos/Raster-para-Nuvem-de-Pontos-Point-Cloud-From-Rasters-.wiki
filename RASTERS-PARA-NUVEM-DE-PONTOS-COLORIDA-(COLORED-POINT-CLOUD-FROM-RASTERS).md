@@ -43,7 +43,7 @@ Clique nos 3 Pontinhos para buscar raster no computador:
 
 Aponte para o arquivo:
 
-
+![ABRIR RASTER NO QGIS](https://github.com/IltonMarcos/Raster-para-Nuvem-de-Pontos-Point-Cloud-From-Rasters-/blob/main/apontar%20para%20o%20arquivo.png)
 
 
 
