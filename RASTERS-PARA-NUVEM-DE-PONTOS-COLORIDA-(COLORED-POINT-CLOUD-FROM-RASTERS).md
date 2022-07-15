@@ -56,7 +56,7 @@ Como Executá-la(*How to run it):
 
 Na caixa de pesquisa de Ferramentas de Processamento do QGIS, digite: “`r.out.xyz`”(* In the QGIS Processing Tools search box, type: “`r.out.xyz`”):
 
-
+![ABRIR RASTER NO QGIS](https://github.com/IltonMarcos/Raster-para-Nuvem-de-Pontos-Point-Cloud-From-Rasters-/blob/main/ferramenta%20routxyz.png)
 
 
 
