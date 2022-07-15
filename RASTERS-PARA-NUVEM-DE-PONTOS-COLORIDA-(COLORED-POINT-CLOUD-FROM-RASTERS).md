@@ -46,7 +46,7 @@ Aponte para o arquivo:
 ![ABRIR RASTER NO QGIS](https://github.com/IltonMarcos/Raster-para-Nuvem-de-Pontos-Point-Cloud-From-Rasters-/blob/main/apontar%20para%20o%20arquivo.png)
 
 
-
+***** OUTRA MANEIRA É SIMPLESMENTE ARRASTAR O MDES PARA DENTRO DO QGIS(* ANOTHER WAY IS TO SIMPLY DRAG MDES INTO QGIS).
 
 
 
