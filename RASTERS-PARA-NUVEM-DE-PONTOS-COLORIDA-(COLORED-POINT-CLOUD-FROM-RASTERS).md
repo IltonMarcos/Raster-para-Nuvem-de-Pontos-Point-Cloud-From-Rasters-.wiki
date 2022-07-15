@@ -37,5 +37,16 @@ MENU: `Camada > Adicionar Camada > Adicionar Camada Raster`
 
 ![ABRIR RASTER NO QGIS](https://github.com/IltonMarcos/Raster-para-Nuvem-de-Pontos-Point-Cloud-From-Rasters-/blob/main/abrir%20raster.png)
 
+Clique nos 3 Pontinhos para buscar raster no computador:
 
 ![ABRIR RASTER NO QGIS](https://github.com/IltonMarcos/Raster-para-Nuvem-de-Pontos-Point-Cloud-From-Rasters-/blob/main/buscar%20raster.png)
+
+Aponte para o arquivo:
+
+
+
+
+
+
+
+
