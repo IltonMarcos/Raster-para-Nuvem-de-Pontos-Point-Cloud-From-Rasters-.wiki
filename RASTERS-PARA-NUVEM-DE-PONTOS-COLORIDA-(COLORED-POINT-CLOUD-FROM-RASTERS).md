@@ -25,5 +25,17 @@ Como instalar o LasTools(*How to install LasTools): https://youtu.be/agPYxWtiyow
 ![QGIS CLOUDCOMPARE RASTERS MDS ORTOFOTO](https://github.com/IltonMarcos/Raster-para-Nuvem-de-Pontos-Point-Cloud-From-Rasters-/blob/main/do%20que%20precisamos.png)
 
 
+## 2. PROCEDIMENTO:
+
+
+### a) MDS PARA NUVEM DE PONTOS.
+
+Importe o MDS para dentro do QGIS.
+
+MENU: `Camada > Adicionar Camada > Adicionar Camada Raster`
+
 
 ![ABRIR RASTER NO QGIS](https://github.com/IltonMarcos/Raster-para-Nuvem-de-Pontos-Point-Cloud-From-Rasters-/blob/main/abrir%20raster.png)
+
+
+![ABRIR RASTER NO QGIS](https://github.com/IltonMarcos/Raster-para-Nuvem-de-Pontos-Point-Cloud-From-Rasters-/blob/main/buscar%20raster.png)
