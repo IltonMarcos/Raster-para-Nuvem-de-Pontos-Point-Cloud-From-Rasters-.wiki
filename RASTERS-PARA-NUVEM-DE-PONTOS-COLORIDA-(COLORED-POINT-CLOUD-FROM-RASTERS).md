@@ -96,3 +96,14 @@ Salve a Nuvem de Pontos como .las ou .laz.( * Save the Point Cloud as .las or .l
 ![RASTER PARA NUVEM DE PONTOS](https://github.com/IltonMarcos/Raster-para-Nuvem-de-Pontos-Point-Cloud-From-Rasters-/blob/main/salvar%20nuvem%20de%20pontos%202.png)
 
 
+### b) COLORIZAÇÃO DA NUVEM DE PONTOS.
+
+De Volta ao QGIS, com o Plugin LasTools instalado, digite na caixa de Ferramentas de Processamento "lascolor"( * Back in QGIS, with the LasTools Plugin installed, type in the Processing Tools box "lascolor")
+
+
+
+
+
+
+
+
