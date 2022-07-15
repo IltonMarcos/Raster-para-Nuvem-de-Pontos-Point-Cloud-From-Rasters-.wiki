@@ -115,6 +115,8 @@ Em “Output LAS/LAZ file [opcional]”, Escolha a pasta onde será salva a nuve
 
 Terminando com sucesso esse processamento, você terá sua nuvem de pontos colorida. Então para comparação, arraste-a para dentro do Qgis, aguarde carregá-la e faça as comparações com o MDS e o ORTOFOTO que você já possui usando a ferramenta de identificação de feições e o plugin MAPSWIPE.
 Caso não saiba como fazer isso, inscreva-se gratuitamente no Curso de QGIS da Geoone(https://geoone.com.br/cursos/curso_gratis) e assista ao vídeo do professor Leandro sobre o plugin (https://youtu.be/IOPsXHt8YI8)
+( * By successfully completing this processing, you will have your colored point cloud. So for comparison, drag it into Qgis, wait for it to load and make comparisons with the MDS and ORTHOFOTO you already have using the feature identification tool and the MAPSWIPE plugin.
+If you don't know how to do this, sign up for the Geoone QGIS Course for free (https://geoone.com.br/cursos/curso_gratis) and watch Professor Leandro's video about the plugin (https://youtu.be /IOPsXHt8YI8))
 
 
 
