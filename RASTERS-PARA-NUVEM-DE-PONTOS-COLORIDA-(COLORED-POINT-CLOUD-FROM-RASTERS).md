@@ -54,9 +54,24 @@ Aponte para o arquivo:
 No QGIS há várias formas de fazer isso, depois de vários testes, a que resultou em melhor performance foi a ferramenta do GRASS “r.out.xyz”.(*In QGIS there are several ways to do this, after several tests, the one that resulted in the best performance was the GRASS tool “r.out.xyz”).
 Como Executá-la(*How to run it):
 
-Na caixa de pesquisa de Ferramentas de Processamento do QGIS, digite: “`r.out.xyz`”(* In the QGIS Processing Tools search box, type: “`r.out.xyz`”):
+Na caixa de pesquisa de Ferramentas de Processamento do QGIS, digite: “r.out.xyz” e dê um clique duplo nela(* In the QGIS Processing Tools search box, type: “r.out.xyz” and double click on it): 
 
 ![ABRIR RASTER NO QGIS](https://github.com/IltonMarcos/Raster-para-Nuvem-de-Pontos-Point-Cloud-From-Rasters-/blob/main/ferramenta%20routxyz.png)
+
+
+Em “Input raster(s)”, clique nos 3 pontinhos, selecione o MDS e volte.(* In “Input raster(s)”, click on the 3 dots, select the MDS and go back.)
+
+Em “Field separator”, vamos digitar “comma”(o separador será a vírgula).(*In “Field separator”, we will type “comma” (the separator will be the comma).)
+
+Em “XYZ File”, vamos nos 3 pontinhos, escolher em “Salvar Arquivo”, escolher a pasta e colocar o nome do arquivo com extensão . xyz. “Salvar”.(*In “XYZ File”, go to the 3 dots, choose “Save File”, choose the folder and put the file name with the extension . X Y Z. "To save".)
+
+Enfim, clique em “Executar”(* Finally, click on “Run”)
+
+
+
+
+
+
 
 
 
