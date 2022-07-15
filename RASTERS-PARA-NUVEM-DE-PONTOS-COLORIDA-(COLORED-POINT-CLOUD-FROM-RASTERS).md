@@ -30,7 +30,7 @@ Como instalar o LasTools(*How to install LasTools): https://youtu.be/agPYxWtiyow
 
 ### a) MDS PARA NUVEM DE PONTOS.
 
-#### Importe o MDS para dentro do QGIS.
+1. Importe o MDS para dentro do QGIS.
 
 MENU: `Camada > Adicionar Camada > Adicionar Camada Raster`
 
@@ -49,5 +49,14 @@ Aponte para o arquivo:
 ***** OUTRA MANEIRA É SIMPLESMENTE ARRASTAR O MDES PARA DENTRO DO QGIS(* ANOTHER WAY IS TO SIMPLY DRAG MDES INTO QGIS).
 
 
-#### b) Extraia o arquivo de coordenadas XYZ de cada pixel do MDS
+2. Extraia o arquivo de coordenadas XYZ de cada pixel do MDS
+
+No QGIS há várias formas de fazer isso, depois de vários testes, a que resultou em melhor performance foi a ferramenta do GRASS “r.out.xyz”.(*In QGIS there are several ways to do this, after several tests, the one that resulted in the best performance was the GRASS tool “r.out.xyz”).
+Como Executá-la(*How to run it):
+
+Na caixa de pesquisa de Ferramentas de Processamento do QGIS, digite: “`r.out.xyz`”(* In the QGIS Processing Tools search box, type: “`r.out.xyz`”):
+
+
+
+
 
