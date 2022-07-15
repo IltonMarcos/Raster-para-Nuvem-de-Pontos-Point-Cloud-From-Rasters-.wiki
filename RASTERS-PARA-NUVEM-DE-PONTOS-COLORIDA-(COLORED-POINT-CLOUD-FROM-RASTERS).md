@@ -91,6 +91,8 @@ Confira se a nuvem de pontos está correta(se tem as informações xyz - ferrame
 
 Salve a Nuvem de Pontos como .las ou .laz.( * Save the Point Cloud as .las or .laz.)
 
+![RASTER PARA NUVEM DE PONTOS](https://github.com/IltonMarcos/Raster-para-Nuvem-de-Pontos-Point-Cloud-From-Rasters-/blob/main/salvar%20nuvem%20de%20pontos.png)
 
+![RASTER PARA NUVEM DE PONTOS](https://github.com/IltonMarcos/Raster-para-Nuvem-de-Pontos-Point-Cloud-From-Rasters-/blob/main/salvar%20nuvem%20de%20pontos%202.png)
 
 
