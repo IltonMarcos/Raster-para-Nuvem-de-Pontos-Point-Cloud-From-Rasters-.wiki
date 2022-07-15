@@ -1,6 +1,6 @@
 # RASTERS PARA NUVEM DE PONTOS COLORIDA (COLORED POINT CLOUD FROM RASTERS)
 
-Este é um procedimento simples para converter rasters(mds e ortofoto) em uma nuvem de pontos colorida usando os softwares livres utilizados no curso da www.geoone.com para processamento de imagens de drones.(*This is a simple procedure to convert rasters (mds and orthophoto) into a colored point cloud using the free software used in the www.geoone.com course for drone image processing.)
+Este é um procedimento simples para converter rasters(mds e ortofoto) em uma nuvem de pontos colorida usando os softwares livres utilizados no curso da www.geoone.com.br para processamento de imagens de drones.(*This is a simple procedure to convert rasters (mds and orthophoto) into a colored point cloud using the free software used in the www.geoone.com.br course for drone image processing.)
 
 
 ***
