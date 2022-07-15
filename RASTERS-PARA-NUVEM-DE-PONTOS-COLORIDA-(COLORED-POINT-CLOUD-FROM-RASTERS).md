@@ -16,6 +16,10 @@ Este é um procedimento simples para converter rasters(mds e ortofoto) em uma nu
 ## 1. DO QUE VAMOS PRECISAR: (WHAT WE WILL NEED:)
 
 a) **RASTER:** Modelo Digital de Superfície(MDS) (* Digital Surface Model (MDS))
+
 b) **RASTER:** Ortofotomosaico(procedente do mesmo processamento do MDS)(*Orthophotomosaic (from the same MDS processing))
+
 c) **Softwares:** QGIS com o Plugin LasTools (WhiteBoxTools pode ser uma alternativa ao Lastools) e CloudCompare. (* QGIS with LasTools Plugin (WhiteBoxTools can be an alternative to Lastools) and CloudCompare.)
+
+
 
