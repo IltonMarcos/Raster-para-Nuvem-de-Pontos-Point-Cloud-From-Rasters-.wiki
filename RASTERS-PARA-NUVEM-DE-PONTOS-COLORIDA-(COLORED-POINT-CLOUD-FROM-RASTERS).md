@@ -20,6 +20,7 @@ a) **RASTER:** Modelo Digital de Superfície(MDS) (* Digital Surface Model (MDS)
 b) **RASTER:** Ortofotomosaico(procedente do mesmo processamento do MDS)(*Orthophotomosaic (from the same MDS processing))
 
 c) **Softwares:** QGIS com o Plugin LasTools (WhiteBoxTools pode ser uma alternativa ao Lastools) e CloudCompare. (* QGIS with LasTools Plugin (WhiteBoxTools can be an alternative to Lastools) and CloudCompare.)
+Como instalar o LasTools(*How to install LasTools): https://youtu.be/agPYxWtiyow
 
 ![QGIS CLOUDCOMPARE RASTERS MDS ORTOFOTO](https://github.com/IltonMarcos/Raster-para-Nuvem-de-Pontos-Point-Cloud-From-Rasters-/blob/main/do%20que%20precisamos.png)
 
