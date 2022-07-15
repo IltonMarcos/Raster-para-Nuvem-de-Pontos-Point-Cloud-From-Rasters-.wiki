@@ -70,6 +70,8 @@ Enfim, clique em “Executar”(* Finally, click on “Run”)
 ![QGIS GRASSS](https://github.com/IltonMarcos/Raster-para-Nuvem-de-Pontos-Point-Cloud-From-Rasters-/blob/main/rodar%20routxyz%20grass.png)
 
 
+3) No CloudCompare, abra o arquivo gerado no procedimento anterior(* c) In CloudCompare, open the file generated in the previous procedure)
+
 
 
 
