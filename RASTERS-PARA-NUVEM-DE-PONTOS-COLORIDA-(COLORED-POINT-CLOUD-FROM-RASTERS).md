@@ -20,7 +20,7 @@ a) **RASTERS:**
 
    - Ortofotomosaico(procedente do mesmo processamento do MDS)e com Compressão de valor “DEFLATE” (*Orthophotomosaic (from the same DSM processing) and with Value Compression “DEFLATE”)
 
-c) **SOFTWARES:** QGIS com o Plugin LasTools (WhiteBoxTools pode ser uma alternativa ao Lastools) e CloudCompare. (* QGIS with LasTools Plugin (WhiteBoxTools can be an alternative to Lastools) and CloudCompare.)
+b) **SOFTWARES:** QGIS com o Plugin LasTools (WhiteBoxTools pode ser uma alternativa ao Lastools) e CloudCompare. (* QGIS with LasTools Plugin (WhiteBoxTools can be an alternative to Lastools) and CloudCompare.)
 Como instalar o LasTools(*How to install LasTools): https://youtu.be/agPYxWtiyow
 
 ![QGIS CLOUDCOMPARE RASTERS MDS ORTOFOTO](https://github.com/IltonMarcos/Raster-para-Nuvem-de-Pontos-Point-Cloud-From-Rasters-/blob/main/do%20que%20precisamos.png)
