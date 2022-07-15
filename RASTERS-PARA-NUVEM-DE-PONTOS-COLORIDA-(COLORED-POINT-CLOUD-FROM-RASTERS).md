@@ -1,7 +1,6 @@
 # RASTERS PARA NUVEM DE PONTOS COLORIDA (COLORED POINT CLOUD FROM RASTERS)
 
-ESTE É UM PROCEDIMENTO SIMPLES PARA CONVERTER RASTERS(MDS E ORTOFOTO) EM UMA NUVEM DE PONTOS
-THIS IS A EASY PROCEDURE TO CONVERT RASTERS(MDS AND ORTHOPHOTOS) INTO A POINT CLOUD
+Este é um procedimento simples para converter rasters(mds e ortofoto) em uma nuvem de pontos colorida usando os softwares livres utilizados no curso da www.geoone.com para processamento de imagens de drones.(*This is a simple procedure to convert rasters (mds and orthophoto) into a colored point cloud using the free software used in the www.geoone.com course for drone image processing.)
 
 
 ***
@@ -14,5 +13,9 @@ THIS IS A EASY PROCEDURE TO CONVERT RASTERS(MDS AND ORTHOPHOTOS) INTO A POINT CL
 ***
 
 
+## 1. DO QUE VAMOS PRECISAR: (WHAT WE WILL NEED:)
 
+a) **RASTER:** Modelo Digital de Superfície(MDS) (* Digital Surface Model (MDS))
+b) **RASTER:** Ortofotomosaico(procedente do mesmo processamento do MDS)(*Orthophotomosaic (from the same MDS processing))
+c) **Softwares:** QGIS com o Plugin LasTools (WhiteBoxTools pode ser uma alternativa ao Lastools) e CloudCompare. (* QGIS with LasTools Plugin (WhiteBoxTools can be an alternative to Lastools) and CloudCompare.)
 
