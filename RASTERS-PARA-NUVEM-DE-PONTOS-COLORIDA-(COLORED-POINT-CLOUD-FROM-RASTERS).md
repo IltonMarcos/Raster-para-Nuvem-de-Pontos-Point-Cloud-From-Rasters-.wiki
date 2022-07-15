@@ -72,6 +72,13 @@ Enfim, clique em “Executar”(* Finally, click on “Run”)
 
 3) No CloudCompare, abra o arquivo gerado no procedimento anterior(* c) In CloudCompare, open the file generated in the previous procedure)
 
+A maneira mais fácil é arrastá-lo para dentro do CloudCompare(* The easiest way is to drag it into CloudCompare.)
+
+
+![RASTER PARA NUVEM DE PONTOS](https://github.com/IltonMarcos/Raster-para-Nuvem-de-Pontos-Point-Cloud-From-Rasters-/blob/main/Importar%20arquivo%20xyz%20para%20o%20CloudCompare.png)
+
+Confira se as informações foram lidas corretamente e clique em “Apply All”.(* Check that the information was read correctly and click “Apply All”.)
+
 
 
 
