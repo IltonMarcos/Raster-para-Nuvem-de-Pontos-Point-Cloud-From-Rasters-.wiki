@@ -83,7 +83,7 @@ Confira se as informações foram lidas corretamente e clique em “Apply All”
 
 Aceite as transformações de Coordenadas clicando em “Apply to All”( * Accept the Coordinate transformations by clicking on “Apply to All”)
 
-
+![RASTER PARA NUVEM DE PONTOS](https://github.com/IltonMarcos/Raster-para-Nuvem-de-Pontos-Point-Cloud-From-Rasters-/blob/main/aceite%20as%20transforma%C3%A7%C3%B5es%20de%20coordenadas.png)
 
 Confira se a nuvem de pontos está correta(se tem as informações xyz - ferramenta “Point Picking” ) e se condiz com o MDS.
 
