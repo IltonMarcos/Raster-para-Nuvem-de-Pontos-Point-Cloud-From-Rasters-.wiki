@@ -15,12 +15,12 @@ Este é um procedimento simples para converter rasters(mds e ortofoto) em uma nu
 
 ## 1. DO QUE VAMOS PRECISAR: (WHAT WE WILL NEED:)
 
-a) **RASTER:** 
+a) **RASTERS:** 
    - Modelo Digital de Superfície(MDS) (* Digital Surface Model (DSM))
 
    - Ortofotomosaico(procedente do mesmo processamento do MDS)e com Compressão de valor “DEFLATE” (*Orthophotomosaic (from the same DSM processing) and with Value Compression “DEFLATE”)
 
-c) **SSOFTWARES:** QGIS com o Plugin LasTools (WhiteBoxTools pode ser uma alternativa ao Lastools) e CloudCompare. (* QGIS with LasTools Plugin (WhiteBoxTools can be an alternative to Lastools) and CloudCompare.)
+c) **SOFTWARES:** QGIS com o Plugin LasTools (WhiteBoxTools pode ser uma alternativa ao Lastools) e CloudCompare. (* QGIS with LasTools Plugin (WhiteBoxTools can be an alternative to Lastools) and CloudCompare.)
 Como instalar o LasTools(*How to install LasTools): https://youtu.be/agPYxWtiyow
 
 ![QGIS CLOUDCOMPARE RASTERS MDS ORTOFOTO](https://github.com/IltonMarcos/Raster-para-Nuvem-de-Pontos-Point-Cloud-From-Rasters-/blob/main/do%20que%20precisamos.png)
